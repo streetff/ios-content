@@ -1,0 +1,20 @@
+{
+  "categories": [
+    {
+      "category": "free_fire_india",
+      "options": [
+        {
+          "id": "aimdrag-ff",
+          "name": "AIMDRAG",
+          "description": "AIMDRAG injector by @tuan2319v (Free Fire)",
+          "version": "1.0",
+          "category": "free_fire_india",
+          "bundle_id": "com.dts.freefireth",
+          "available": true,
+          "has_file": true,
+          "download_url": "https://raw.githubusercontent.com/streetff/ios-content/main/files/AIMDRAG_freefire.3105"
+        }
+      ]
+    }
+  ]
+}
